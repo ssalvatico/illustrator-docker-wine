@@ -2,8 +2,8 @@ FROM ubuntu:22.04
 
 # If you need a corporate proxy for the build, pass it with:
 #   docker build --build-arg http_proxy=http://your.proxy:port ...
-ARG http_proxy="http://10.100.254.219:3128"
-ARG https_proxy="http://10.100.254.219:3128"
+ARG http_proxy=""
+ARG https_proxy=""
 
 ENV http_proxy=${http_proxy}
 ENV https_proxy=${https_proxy}
