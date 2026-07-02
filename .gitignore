@@ -1,0 +1,11 @@
+# Proprietary Adobe software: not distributed in this repo.
+# Each user must copy their own licensed installation here.
+IllustratorCC17/*
+!IllustratorCC17/.gitkeep
+
+# Personal user projects (may be private or heavy)
+Projects/*
+!Projects/.gitkeep
+
+# System files
+.DS_Store
