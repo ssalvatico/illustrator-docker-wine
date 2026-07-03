@@ -10,7 +10,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "--- Starting Illustrator ---"
 xhost +local:docker
 
-docker run -it \
+docker run -it --rm \
     -e DISPLAY=$DISPLAY \
     -e LIBGL_ALWAYS_SOFTWARE=1 \
     --ipc=host \
